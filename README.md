@@ -35,7 +35,7 @@ Alt behandles i minnet i brukerens egen nettleser og forsvinner ved oppfriskning
 
 - HTML
 - CSS
-- Vanilje JavaScript
+- Vanilla JavaScript
 - [Vite](https://vitejs.dev/) for lokal utvikling og bygging
 - [jsQR](https://github.com/cozmo/jsQR) for QR-dekoding i nettleseren
 - Cloudflare Pages for hosting
